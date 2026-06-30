@@ -1,0 +1,10 @@
+{
+  "input": {
+    "prompt": "Translate the following Chinese sentence into English:\n一只宇航服的猫站在月球上 <en>",
+    "sampling_params": {
+      "temperature": 0,
+      "max_tokens": 128,
+      "skip_special_tokens": true
+    }
+  }
+}
