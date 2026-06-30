@@ -10,7 +10,7 @@ ADD https://huggingface.co/ByteDance-Seed/Seed-X-PPO-7B/resolve/main/tokenizer.j
 COPY tokenizer/tokenizer_config.json /opt/seed-x-tokenizer/tokenizer_config.json
 COPY tokenizer/special_tokens_map.json /opt/seed-x-tokenizer/special_tokens_map.json
 
-RUN python -c "from transformers import AutoTokenizer; tok = AutoTokenizer.from_pretrained('/opt/seed-x-tokenizer'); print(type(tok).__name__, len(tok))"
+RUN python3 -c "from transformers import AutoTokenizer; tok = AutoTokenizer.from_pretrained('/opt/seed-x-tokenizer'); print(type(tok).__name__, len(tok))"
 
 ENV MODEL_NAME=ByteDance-Seed/Seed-X-PPO-7B \
     TOKENIZER=/opt/seed-x-tokenizer \
